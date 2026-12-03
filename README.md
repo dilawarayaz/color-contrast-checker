@@ -4,7 +4,7 @@
 
 Pick two colors and get the exact contrast ratio, AA / AAA verdicts for normal and large text, a live preview of your colors in action — and a one-click fix when your colors fail. No sign-up, no uploads, no API keys.
 
-👉 **Live demo:** https://color-contrast-checker.vercel.app/
+👉 **Live demo:** https://color-contrast-checker-five.vercel.app/
 
 ## What it does
 
